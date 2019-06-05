@@ -1,6 +1,7 @@
 """
 Features extraction for addresses detecting classifier.
 """
+import utils.session
 import json
 import os
 import re
