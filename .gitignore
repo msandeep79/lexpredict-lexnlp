@@ -90,7 +90,6 @@ celerybeat-schedule
 *.sage.py
 
 # dotenv
-.env
 
 # virtualenv
 .venv
@@ -114,3 +113,5 @@ benchmarks
 lexnlp/extract/en/contracts/data/*.model
 /.pytest_cache/
 
+config.bat
+node_modules
